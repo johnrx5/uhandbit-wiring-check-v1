@@ -1,0 +1,28 @@
+{
+    "name": "uhandbit-wiring-check-v1",
+    "version": "0.0.1",
+    "description": "uHandbit wiring check: one servo at a time, number on the LEDs",
+    "dependencies": {
+        "core": "*",
+        "startbit": "github:LOBOT-ROBOT/Startbit#2612fca2d4bd55ffe8ece856df7888ba5f4f8f1e",
+        "microphone": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "master",
+        "tag": "v9.1.2",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/675268a03d3882724c82ff91bceba92370e704ae",
+        "target": "9.0.12",
+        "pxt": "13.2.17",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
